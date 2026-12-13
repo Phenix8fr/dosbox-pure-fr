@@ -1,0 +1,638 @@
+# TRADUCTION FRANÇAISE DE DOSBOX PURE UNLEASHED
+# Format : texte anglais ||| texte français   (une ligne par phrase, dans la section du fichier concerné)
+# Les \n, \\, %d, %s, %c... doivent être recopiés à l'identique. Les espaces au début et à la fin comptent.
+# Une ligne qui commence par # est un commentaire.
+
+### dosbox-pure/core_options.h
+General ||| Général
+Input ||| Commandes
+Performance ||| Performances
+Video ||| Vidéo
+System ||| Système
+General settings (save states, start menu, fixed FPS). ||| Réglages généraux (sauvegardes rapides, menu de démarrage, FPS fixe).
+General settings (hotkeys, start menu, fixed FPS). ||| Réglages généraux (raccourcis, menu de démarrage, FPS fixe).
+Keyboard, mouse and joystick settings. ||| Réglages du clavier, de la souris et du joystick.
+Adjust the performance of the emulated CPU. ||| Règle la puissance du processeur émulé.
+Settings for the emulated graphics card and aspect ratio. ||| Réglages de la carte graphique émulée et du format d'image.
+Other hardware emulation settings for RAM, CPU and OS. ||| Autres réglages matériels : mémoire, processeur et système.
+MIDI, SoundBlaster and other audio settings. ||| MIDI, SoundBlaster et autres réglages audio.
+Hotkey Modifier ||| Touche des raccourcis
+Set which modifier keys need to be held to use hotkeys. ||| Choisit la ou les touches à maintenir pour utiliser les raccourcis.
+   F1  - Pause/Resume (F12 to step a frame while paused) |||    F1  - Pause/Reprise (F12 : image suivante en pause)
+   F2  - Slow Motion (toggle/while holding) |||    F2  - Ralenti (bascule/maintien)
+   F3  - Fast Forward (toggle/while holding) |||    F3  - Avance rapide (bascule/maintien)
+   F5  - Quick Save |||    F5  - Sauvegarde rapide
+   F7  - Full Screen/Window |||    F7  - Plein écran/Fenêtre
+   F9  - Quick Load |||    F9  - Chargement rapide
+   F11 - Lock Mouse |||    F11 - Bloquer la souris
+   F12 - Toggle On-Screen Menu |||    F12 - Afficher/masquer le menu
+None ||| Aucun
+Fast Forward/Slow Motion Mode ||| Mode avance rapide/ralenti
+Set if fast forward and slow motion is a toggle or hold. ||| Choisit si l'avance rapide et le ralenti s'activent par bascule ou en maintenant la touche.
+Toggle ||| Bascule
+Hold ||| Maintien
+Fast Forward Limit ||| Limite de l'avance rapide
+Set the limit of fast forwarding. ||| Règle la vitesse maximale de l'avance rapide.
+As fast as possible ||| Le plus vite possible
+Slow Motion Rate ||| Vitesse du ralenti
+Set the speed while slow motion is active. ||| Règle la vitesse pendant le ralenti.
+Always Enable System Hotkeys ||| Toujours activer les raccourcis système
+Set if ALT+F4 (Quit) and ALT+Enter (Full Screen) are handled even while a game is running. ||| Indique si ALT+F4 (Quitter) et ALT+Entrée (Plein écran) fonctionnent même pendant une partie.
+Off ||| Désactivé
+On ||| Activé
+Middle Mouse Button Open Menu ||| Clic du milieu pour ouvrir le menu
+If enabled the middle mouse button will open/close the On-Screen Menu. ||| Si activé, le bouton du milieu de la souris ouvre/ferme le menu à l'écran.
+Mouse Lock Default Status ||| Souris bloquée au démarrage
+Will have the mouse locked at program start if enabled. ||| Si activé, la souris est bloquée dans la fenêtre dès le lancement.
+Force Output FPS ||| Forcer les images par seconde (FPS)
+Enable this to force output at a fixed rate. Try 60 FPS if you encounter screen tearing or vsync issues. ||| Force l'affichage à un nombre fixe d'images par seconde. Essayez 60 FPS en cas d'image déchirée ou de problème de synchronisation verticale.
+Output will have frames skipped at lower rates and frames duplicated at higher rates. ||| Des images sont sautées aux valeurs basses et doublées aux valeurs hautes.
+On (10 FPS) ||| Activé (10 FPS)
+On (15 FPS) ||| Activé (15 FPS)
+On (20 FPS) ||| Activé (20 FPS)
+On (30 FPS) ||| Activé (30 FPS)
+On (35 FPS) ||| Activé (35 FPS)
+On (50 FPS) ||| Activé (50 FPS)
+On (60 FPS) ||| Activé (60 FPS)
+On (70 FPS) ||| Activé (70 FPS)
+On (90 FPS) ||| Activé (90 FPS)
+On (120 FPS) ||| Activé (120 FPS)
+On (144 FPS) ||| Activé (144 FPS)
+On (240 FPS) ||| Activé (240 FPS)
+On (360 FPS) ||| Activé (360 FPS)
+Save States Support ||| Sauvegardes rapides
+Make sure to test it in each game before using it. Complex late era DOS games might have problems. ||| Testez-les dans chaque jeu avant de vous y fier. Les jeux DOS récents et complexes peuvent poser problème.
+Be aware that states saved with different video, CPU or memory settings are not loadable. ||| Attention : une sauvegarde faite avec d'autres réglages vidéo, processeur ou mémoire ne peut pas être chargée.
+Rewind support comes at a high performance cost and needs at least 40MB of rewind buffer. ||| Le retour en arrière demande beaucoup de puissance et au moins 40 Mo de mémoire tampon.
+Enable save states ||| Activer les sauvegardes rapides
+Enable save states with rewind ||| Activer les sauvegardes rapides et le retour en arrière
+Disabled ||| Désactivé
+Advanced > Use Strict Mode ||| Avancé > Mode strict
+Disable the command line, running installed operating systems and using .BAT/.COM/.EXE/DOS.YML files from the save game. ||| Désactive la ligne de commande, le lancement des systèmes installés et les fichiers .BAT/.COM/.EXE/DOS.YML de la sauvegarde.
+Advanced > Loading of dosbox.conf ||| Avancé > Chargement de dosbox.conf
+DOSBox Pure is meant to be configured via core options but optionally supports loading of legacy .conf files. ||| DOSBox Pure se règle avec ces options, mais peut aussi charger les anciens fichiers .conf.
+Disabled conf support (default) ||| Fichiers .conf désactivés (par défaut)
+Try 'dosbox.conf' in the loaded content (ZIP or folder) ||| Chercher 'dosbox.conf' dans le contenu chargé (ZIP ou dossier)
+Try '.conf' with same name as loaded content (next to ZIP or folder) ||| Chercher un '.conf' du même nom que le contenu (à côté du ZIP ou du dossier)
+Advanced > Start Menu ||| Avancé > Menu de démarrage
+Set the behavior of the start menu before and after launching a game. ||| Règle le comportement du menu de démarrage avant et après le lancement d'un jeu.
+You can also force it to open by holding shift or L2/R2 when selecting 'Restart'. ||| Vous pouvez aussi l'ouvrir en maintenant MAJ ou L2/R2 en choisissant 'Redémarrer'.
+Show at start, show again after game ends (default) ||| Afficher au début et à la fin du jeu (par défaut)
+Show at start, exit emulator 5 seconds after auto started game ends ||| Afficher au début, quitter 5 secondes après la fin du jeu lancé automatiquement
+Show at start, exit emulator 3 seconds after auto started game ends ||| Afficher au début, quitter 3 secondes après la fin du jeu lancé automatiquement
+Show at start, exit emulator immediately after auto started game ends ||| Afficher au début, quitter dès la fin du jeu lancé automatiquement
+Ignore auto start setting, always show menu on startup and after game ends ||| Ignorer le lancement automatique, toujours afficher le menu au début et à la fin
+Advanced > Menu Transparency ||| Avancé > Transparence du menu
+Set the transparency level of the Menu and the On-Screen Keyboard. ||| Règle la transparence du menu et du clavier virtuel.
+Use L3 Button to Show Menu ||| Bouton L3 pour afficher le menu
+Always bind the L3 controller button to show the menu to swap CDs/Disks and use the On-Screen Keyboard. ||| Le bouton L3 de la manette affiche toujours le menu, pour changer de CD/disque ou utiliser le clavier virtuel.
+On (Default to Menu) ||| Activé (ouvre le menu)
+On (Default to On-Screen Keyboard) ||| Activé (ouvre le clavier virtuel)
+On (Only On-Screen Keyboard While in Game) ||| Activé (seulement le clavier virtuel en jeu)
+Mouse Input Mode ||| Mode de la souris
+You can disable input handling from a mouse or a touchscreen (emulated mouse through joypad will still work). ||| Permet d'ignorer la souris ou l'écran tactile (la souris émulée par la manette fonctionne toujours).
+In touchpad mode use drag to move, tap to click, two finger tap to right-click and press-and-hold to drag ||| En mode pavé tactile : glisser pour déplacer, toucher pour cliquer, toucher à deux doigts pour le clic droit, appui long pour faire glisser
+Touchpad mode (default, see description, best for touch screens) ||| Mode pavé tactile (par défaut, voir la description, idéal pour les écrans tactiles)
+Auto (virtual or direct) ||| Auto (virtuel ou direct)
+Virtual mouse movement ||| Déplacement virtuel de la souris
+Direct controlled mouse (not supported by all games) ||| Souris en contrôle direct (pas reconnu par tous les jeux)
+Off (ignore mouse inputs) ||| Désactivé (souris ignorée)
+Auto (default) ||| Auto (par défaut)
+Touchpad mode (see description, best for touch screens) ||| Mode pavé tactile (voir la description, idéal pour les écrans tactiles)
+Bind Mouse Wheel To Key ||| Molette de la souris sur des touches
+Bind mouse wheel up and down to two keyboard keys to be able to use it in DOS games. ||| Associe la molette (haut/bas) à deux touches du clavier pour l'utiliser dans les jeux DOS.
+Left-Bracket/Right-Bracket ||| Crochet gauche/Crochet droit
+Comma/Period ||| Virgule/Point
+Page-Up/Page-Down ||| Page préc./Page suiv.
+Home/End ||| Début/Fin
+Delete/Page-Down ||| Suppr/Page suiv.
+Minus/Equals ||| Moins/Égal
+Semicolon/Quote ||| Point-virgule/Apostrophe
+Numpad Minus/Plus ||| Pavé num. Moins/Plus
+Numpad Divide/Multiply ||| Pavé num. Diviser/Multiplier
+Up/Down ||| Haut/Bas
+Left/Right ||| Gauche/Droite
+Disable ||| Désactiver
+Mouse Sensitivity ||| Sensibilité de la souris
+Sets the overall mouse cursor movement speed. ||| Règle la vitesse générale du curseur de la souris.
+Advanced > Horizontal Mouse Sensitivity ||| Avancé > Sensibilité horizontale de la souris
+Experiment with this value if the mouse is too fast/slow when moving left/right. Also allows disabling one axis. ||| À ajuster si la souris est trop rapide ou trop lente de gauche à droite. Permet aussi de désactiver un axe.
+Disable Horizontal Movement ||| Désactiver le mouvement horizontal
+Disable Vertical Movement ||| Désactiver le mouvement vertical
+Advanced > Action Wheel Inputs ||| Avancé > Commandes de la roue d'actions
+Sets which inputs control the action wheel. ||| Choisit les commandes qui pilotent la roue d'actions.
+Right Stick, D-Pad, Mouse (Default) ||| Stick droit, croix, souris (par défaut)
+Right Stick, D-Pad ||| Stick droit, croix
+Right Stick, Mouse ||| Stick droit, souris
+Right Stick ||| Stick droit
+Both Sticks, D-Pad, Mouse ||| Deux sticks, croix, souris
+Both Sticks, D-Pad ||| Deux sticks, croix
+Both Sticks, Mouse ||| Deux sticks, souris
+Both Sticks ||| Deux sticks
+Left Stick, D-Pad, Mouse ||| Stick gauche, croix, souris
+Left Stick, D-Pad ||| Stick gauche, croix
+Left Stick, Mouse ||| Stick gauche, souris
+Left Stick ||| Stick gauche
+D-Pad, Mouse ||| Croix, souris
+D-Pad ||| Croix directionnelle
+Mouse ||| Souris
+Advanced > Automatic Game Pad Mappings ||| Avancé > Configuration automatique de la manette
+DOSBox Pure can automatically apply a gamepad control mapping scheme when it detects a game. ||| DOSBox Pure peut configurer automatiquement la manette quand il reconnaît un jeu.
+These button mappings are provided by the Keyb2Joypad Project (by Jemy Murphy and bigjim). ||| Ces configurations viennent du projet Keyb2Joypad (par Jemy Murphy et bigjim).
+On (default) ||| Activé (par défaut)
+Enable with notification on game detection ||| Activé, avec un message quand un jeu est reconnu
+Advanced > Keyboard Layout ||| Avancé > Disposition du clavier
+Select the keyboard layout (will not change the On-Screen Keyboard). ||| Choisit la disposition du clavier (ne change pas le clavier virtuel).
+US (default) ||| États-Unis (par défaut)
+UK ||| Royaume-Uni
+Belgium ||| Belgique
+Brazil ||| Brésil
+Croatia ||| Croatie
+Czech Republic ||| République tchèque
+Denmark ||| Danemark
+Finland ||| Finlande
+Germany ||| Allemagne
+Greece ||| Grèce
+Hungary ||| Hongrie
+Iceland ||| Islande
+Italy ||| Italie
+Netherlands ||| Pays-Bas
+Norway ||| Norvège
+Poland ||| Pologne
+Russia ||| Russie
+Slovakia ||| Slovaquie
+Slovenia ||| Slovénie
+Spain ||| Espagne
+Sweden ||| Suède
+Switzerland (German) ||| Suisse (allemand)
+Switzerland (French) ||| Suisse (français)
+Turkey ||| Turquie
+Advanced > Joystick Analog Deadzone ||| Avancé > Zone morte des sticks analogiques
+Set the deadzone of the joystick analog sticks. May be used to eliminate drift caused by poorly calibrated joystick hardware. ||| Règle la zone morte des sticks analogiques. Utile pour supprimer la dérive d'un joystick mal calibré.
+Advanced > Enable Joystick Timed Intervals ||| Avancé > Intervalles temporisés du joystick
+Enable timed intervals for joystick axes. Experiment with this option if your joystick drifts. ||| Active des intervalles temporisés pour les axes du joystick. À essayer si votre joystick dérive.
+Emulated Performance ||| Puissance émulée
+The raw performance that DOSBox will try to emulate. ||| La puissance brute que DOSBox essaie d'émuler.
+AUTO - DOSBox will try to detect performance needs (default) ||| AUTO - DOSBox détecte la puissance nécessaire (par défaut)
+MAX - Emulate as many instructions as possible ||| MAX - Émule le plus d'instructions possible
+8086/8088, 4.77 MHz from 1980 (315 cps) ||| 8086/8088, 4,77 MHz de 1980 (315 cps)
+286, 6 MHz from 1982 (1320 cps) ||| 286, 6 MHz de 1982 (1320 cps)
+286, 12.5 MHz from 1985 (2750 cps) ||| 286, 12,5 MHz de 1985 (2750 cps)
+386, 20 MHz from 1987 (4720 cps) ||| 386, 20 MHz de 1987 (4720 cps)
+386DX, 33 MHz from 1989 (7800 cps) ||| 386DX, 33 MHz de 1989 (7800 cps)
+486DX, 33 MHz from 1990 (13400 cps) ||| 486DX, 33 MHz de 1990 (13400 cps)
+486DX2, 66 MHz from 1992 (26800 cps) ||| 486DX2, 66 MHz de 1992 (26800 cps)
+Pentium, 100 MHz from 1995 (77000 cps) ||| Pentium, 100 MHz de 1995 (77000 cps)
+Pentium II, 300 MHz from 1997 (200000 cps) ||| Pentium II, 300 MHz de 1997 (200000 cps)
+Pentium III, 600 MHz from 1999 (500000 cps) ||| Pentium III, 600 MHz de 1999 (500000 cps)
+AMD Athlon, 1.2 GHz from 2000 (1000000 cps) ||| AMD Athlon, 1,2 GHz de 2000 (1000000 cps)
+Detailed > Maximum Emulated Performance ||| Détaillé > Puissance émulée maximale
+With dynamic CPU speed (AUTO or MAX above), the maximum emulated performance level. ||| Avec une vitesse dynamique (AUTO ou MAX ci-dessus), la puissance émulée maximale.
+Unlimited ||| Illimitée
+Detailed > Performance Scale ||| Détaillé > Ajustement de la puissance
+Fine tune the emulated performance for specific needs. ||| Ajuste finement la puissance émulée selon les besoins.
+Detailed > Limit CPU Usage ||| Détaillé > Limiter l'utilisation du processeur
+When emulating DOS as fast as possible, how much time per frame should be used by the emulation. ||| Quand DOS est émulé le plus vite possible, part du temps de chaque image laissée à l'émulation.
+Lower this if your device becomes hot while using this core. ||| Baissez cette valeur si votre appareil chauffe.
+Advanced > Show Performance Statistics ||| Avancé > Statistiques de performances
+Enable this to show statistics about performance and framerate and check if emulation runs at full speed. ||| Affiche les performances et les images par seconde, pour vérifier que l'émulation tourne à pleine vitesse.
+Simple ||| Simples
+Detailed information ||| Informations détaillées
+Emulated Graphics Chip (restart required) ||| Carte graphique émulée (redémarrage nécessaire)
+The type of graphics chip that DOSBox will emulate. ||| Le type de carte graphique que DOSBox émule.
+SVGA (Super Video Graphics Array) (default) ||| SVGA (Super Video Graphics Array) (par défaut)
+CGA Mode ||| Mode CGA
+The CGA variation that is being emulated. ||| La variante de CGA émulée.
+Early model, composite mode auto (default) ||| Premier modèle, mode composite auto (par défaut)
+Early model, composite mode on ||| Premier modèle, mode composite activé
+Early model, composite mode off ||| Premier modèle, mode composite désactivé
+Late model, composite mode auto ||| Modèle récent, mode composite auto
+Late model, composite mode on ||| Modèle récent, mode composite activé
+Late model, composite mode off ||| Modèle récent, mode composite désactivé
+Hercules Color Mode ||| Couleurs Hercules
+The color scheme for Hercules emulation. ||| Les couleurs de l'émulation Hercules.
+Black & white (default) ||| Noir et blanc (par défaut)
+Black & amber ||| Noir et ambre
+Black & green ||| Noir et vert
+SVGA Mode (restart required) ||| Mode SVGA (redémarrage nécessaire)
+The SVGA variation that is being emulated. Try changing this if you encounter graphical glitches. ||| La variante de SVGA émulée. Essayez d'en changer en cas de défauts graphiques.
+S3 Trio64 (default) ||| S3 Trio64 (par défaut)
+S3 Trio64 no-line buffer hack (reduces flickering in some games) ||| S3 Trio64 sans tampon de ligne (réduit le scintillement dans certains jeux)
+SVGA Memory (restart required) ||| Mémoire SVGA (redémarrage nécessaire)
+The amount of memory available to the emulated SVGA card. ||| La quantité de mémoire de la carte SVGA émulée.
+512KB ||| 512 Ko
+1MB ||| 1 Mo
+2MB (default) ||| 2 Mo (par défaut)
+3MB ||| 3 Mo
+4MB ||| 4 Mo
+8MB (not always recognized) ||| 8 Mo (pas toujours reconnu)
+3dfx Voodoo Emulation ||| Émulation 3dfx Voodoo
+Enables certain games with support for the Voodoo 3D accelerator. ||| Pour les jeux compatibles avec l'accélérateur 3D Voodoo.
+3dfx Voodoo Graphics SST-1/2 emulator by Aaron Giles and the MAME team (license: BSD-3-Clause) ||| Émulateur 3dfx Voodoo Graphics SST-1/2 par Aaron Giles et l'équipe MAME (licence : BSD-3-Clause)
+Enabled - 8MB memory (default) ||| Activé - 8 Mo de mémoire (par défaut)
+Enabled - 12MB memory, Dual Texture ||| Activé - 12 Mo de mémoire, double texture
+Enabled - 4MB memory, Low Resolution Only ||| Activé - 4 Mo de mémoire, basse résolution uniquement
+3dfx Voodoo Performance ||| Performances 3dfx Voodoo
+Options to tweak the behavior of the 3dfx Voodoo emulation. ||| Règle le fonctionnement de l'émulation 3dfx Voodoo.
+Switching to OpenGL requires a restart. ||| Le passage à OpenGL demande un redémarrage.
+If OpenGL is available, host-side 3D acceleration is used which can make 3D rendering much faster.\n ||| Si OpenGL est disponible, la carte graphique du PC est utilisée, ce qui peut rendre la 3D beaucoup plus rapide.\n
+Auto will use OpenGL if it is the active video driver in the frontend. ||| Auto utilise OpenGL s'il est le pilote vidéo actif de l'interface.
+Hardware OpenGL ||| OpenGL matériel
+Software Multi Threaded ||| Logiciel multi-thread
+Software Multi Threaded, low quality ||| Logiciel multi-thread, basse qualité
+Software Single Threaded, low quality ||| Logiciel mono-thread, basse qualité
+Software Single Threaded ||| Logiciel mono-thread
+3dfx Voodoo OpenGL Scaling ||| Agrandissement OpenGL 3dfx Voodoo
+Increase the native resolution of the rendered image. ||| Augmente la résolution de l'image calculée.
+3dfx Voodoo Gamma Correction ||| Correction gamma 3dfx Voodoo
+Change brightness of rendered 3dfx output. ||| Change la luminosité de l'image 3dfx.
+Disable Gamma Correction ||| Désactiver la correction gamma
+Scaling ||| Mise à l'échelle
+Choose how to scale the game display to the window/fullscreen resolution. Integer scaling will enforce all pixels to be the same size but may add a border. ||| Choisit comment l'image du jeu est agrandie à la taille de la fenêtre ou de l'écran. La mise à l'échelle entière garde des pixels de taille identique mais peut ajouter une bordure.
+Sharp Scaling (default) ||| Nette (par défaut)
+Simple Scaling (nearest neighbor) ||| Simple (plus proche voisin)
+Bilinear Scaling ||| Bilinéaire
+Integer Scaling ||| Entière
+CRT Filter ||| Filtre écran cathodique
+Enable CRT filter effect on displayed screen (works best on high resolution displays and without integer scaling). ||| Imite un écran cathodique (meilleur rendu sur un écran haute résolution et sans mise à l'échelle entière).
+Only Scanlines ||| Lignes de balayage seules
+TV style phosphors ||| Luminophores type télévision
+Aperture-grille phosphors ||| Luminophores à grille d'ouverture
+Stretched VGA style phosphors ||| Luminophores type VGA étirés
+VGA style phosphors ||| Luminophores type VGA
+CRT Filter Scanline Intensity ||| Filtre cathodique : lignes de balayage
+No scanline gaps ||| Sans écart entre les lignes
+Weaker gaps ||| Écarts très faibles
+Weak gaps ||| Écarts faibles
+Normal gaps ||| Écarts normaux
+Strong gaps ||| Écarts forts
+Stronger gaps ||| Écarts très forts
+Strongest gaps ||| Écarts maximum
+CRT Filter Blur/Sharpness ||| Filtre cathodique : flou/netteté
+Blurry ||| Flou
+Smooth ||| Doux
+Default ||| Par défaut
+Pixely ||| Pixelisé
+Sharper ||| Plus net
+Sharpest ||| Très net
+CRT Filter Phosphor Mask Strength ||| Filtre cathodique : force du masque
+Weak ||| Faible
+Strong ||| Fort
+Very Strong ||| Très fort
+CRT Filter Curvature ||| Filtre cathodique : courbure
+CRT Filter Rounded Corner ||| Filtre cathodique : coins arrondis
+Aspect Ratio Correction ||| Correction du format d'image
+Adjust the aspect ratio to approximate what a CRT monitor would display (works best on high resolution displays and without integer scaling). ||| Ajuste le format d'image comme sur un écran cathodique (meilleur rendu sur un écran haute résolution et sans mise à l'échelle entière).
+Off (default) ||| Désactivé (par défaut)
+On (single-scan) ||| Activé (balayage simple)
+On (double-scan when applicable) ||| Activé (double balayage si possible)
+Padded to 4:3 (single-scan) ||| Complété en 4:3 (balayage simple)
+Padded to 4:3 (double-scan when applicable) ||| Complété en 4:3 (double balayage si possible)
+Stretch the display to fill the window, ignoring any content aspect ratio ||| Étirer l'image pour remplir la fenêtre, sans respecter le format
+Overscan Border Size ||| Taille de la bordure
+When enabled, show a border around the display. Some games use the color of the border to convey information. ||| Si activé, affiche une bordure autour de l'image. Certains jeux utilisent sa couleur pour donner des informations.
+Small ||| Petite
+Medium ||| Moyenne
+Large ||| Grande
+Memory Size (restart required) ||| Taille de la mémoire (redémarrage nécessaire)
+The amount of (high) memory that the emulated machine has. You can also disable extended memory (EMS/XMS). ||| La quantité de mémoire (haute) de la machine émulée. Vous pouvez aussi désactiver la mémoire étendue (EMS/XMS).
+Using more than the default is not recommended, due to incompatibility with certain games and applications. ||| Dépasser la valeur par défaut est déconseillé : certains jeux et logiciels deviennent incompatibles.
+Disable extended memory (no EMS/XMS) ||| Désactiver la mémoire étendue (pas d'EMS/XMS)
+4 MB ||| 4 Mo
+8 MB ||| 8 Mo
+16 MB (default) ||| 16 Mo (par défaut)
+24 MB ||| 24 Mo
+32 MB ||| 32 Mo
+48 MB ||| 48 Mo
+64 MB ||| 64 Mo
+96 MB ||| 96 Mo
+128 MB ||| 128 Mo
+224 MB ||| 224 Mo
+256 MB ||| 256 Mo
+512 MB ||| 512 Mo
+1024 MB ||| 1024 Mo
+Modem Type ||| Type de modem
+Type of emulated modem on COM1 for netplay. With the dial-up modem, one side needs to dial any number to connect. ||| Modem émulé sur COM1 pour le jeu en réseau. Avec le modem téléphonique, un des joueurs compose n'importe quel numéro pour se connecter.
+Null Modem (Direct Serial) ||| Null Modem (liaison série directe)
+Dial-Up Modem (Hayes Standard) ||| Modem téléphonique (standard Hayes)
+CPU Type (restart required) ||| Type de processeur (redémarrage nécessaire)
+Emulated CPU type. Auto is the fastest choice. ||| Le type de processeur émulé. Auto est le choix le plus rapide.
+Games that require specific CPU type selection: ||| Jeux qui demandent un type de processeur précis :
+486 (slow): Betrayal in Antara ||| 486 (lent) : Betrayal in Antara
+Pentium (slow): Fifa International Soccer 1994, Windows 95/Windows 3.x games ||| Pentium (lent) : Fifa International Soccer 1994, jeux Windows 95/Windows 3.x
+Auto - Mixed feature set with maximum performance and compatibility ||| Auto - Fonctions mixtes, performances et compatibilité maximales
+386 - 386 instruction with fast memory access ||| 386 - Instructions 386 avec accès mémoire rapide
+386 (slow) - 386 instruction set with memory privilege checks ||| 386 (lent) - Instructions 386 avec contrôle des droits mémoire
+386 (prefetch) - With prefetch queue emulation (only on 'auto' and 'normal' core) ||| 386 (prefetch) - Avec émulation de la file de préchargement (cœurs 'auto' et 'normal' seulement)
+486 (slow) - 486 instruction set with memory privilege checks ||| 486 (lent) - Instructions 486 avec contrôle des droits mémoire
+Pentium (slow) - 586 instruction set with memory privilege checks ||| Pentium (lent) - Instructions 586 avec contrôle des droits mémoire
+Pentium MMX (slow) - 586 instruction set with MMX extension ||| Pentium MMX (lent) - Instructions 586 avec extension MMX
+Advanced > CPU Core ||| Avancé > Cœur du processeur
+Emulation method (DOSBox CPU core) used. ||| La méthode d'émulation utilisée (cœur processeur de DOSBox).
+Auto - Real-mode games use normal, protected-mode games use dynamic ||| Auto - normal pour les jeux en mode réel, dynamique pour le mode protégé
+Dynamic - Dynamic recompilation (fast, using dynamic_x86 implementation) ||| Dynamique - Recompilation dynamique (rapide, version dynamic_x86)
+Dynamic - Dynamic recompilation (fast, using dynrec implementation) ||| Dynamique - Recompilation dynamique (rapide, version dynrec)
+Normal (interpreter) ||| Normal (interpréteur)
+Simple (interpreter optimized for old real-mode games) ||| Simple (interpréteur optimisé pour les vieux jeux en mode réel)
+Advanced > OS Disk Modifications (restart required) ||| Avancé > Modifications du disque système (redémarrage nécessaire)
+When running an installed operating system, modifications to the C: drive will be made on the disk image by default. ||| Avec un système d'exploitation installé, les modifications du lecteur C: sont écrites par défaut dans l'image disque.
+Setting it to 'Discard' allows the content to be closed any time without worry of file system or registry corruption. ||| Avec 'Abandonner', on peut fermer à tout moment sans risque d'abîmer les fichiers ou le registre.
+When using 'Save Difference Per Content' the disk image must never be modified again, otherwise existing differences become unusable. ||| Avec 'Enregistrer les différences par contenu', l'image disque ne doit plus jamais être modifiée, sinon les différences enregistrées deviennent inutilisables.
+Keep (default) ||| Conserver (par défaut)
+Discard ||| Abandonner
+Save Difference Per Content ||| Enregistrer les différences par contenu
+Advanced > Free Space on D: in OS (restart required) ||| Avancé > Espace libre sur D: dans le système (redémarrage nécessaire)
+Controls the amount of free space available on the D: drive when running an installed operating system. ||| Règle l'espace libre du lecteur D: avec un système d'exploitation installé.
+If the total size of the D: drive (data + free space) exceeds 2 GB, it can't be used in earlier versions of Windows 95. ||| Si la taille totale de D: (données + espace libre) dépasse 2 Go, les premières versions de Windows 95 ne peuvent pas l'utiliser.
+WARNING: Created save files are tied to this setting, so changing this will hide all existing D: drive changes. ||| ATTENTION : les sauvegardes dépendent de ce réglage ; le changer masque toutes les modifications déjà faites sur D:.
+1GB (default) ||| 1 Go (par défaut)
+2GB ||| 2 Go
+4GB ||| 4 Go
+8GB ||| 8 Go
+Discard Changes to D: ||| Abandonner les modifications de D:
+Disable D: Hard Disk (use only CD-ROM) ||| Désactiver le disque dur D: (CD-ROM seulement)
+Advanced > Force Normal Core in OS ||| Avancé > Forcer le cœur normal dans le système
+The normal core can be more stable when running an installed operating system. ||| Le cœur normal peut être plus stable avec un système d'exploitation installé.
+This can be toggled on and off to navigate around crashes. ||| Activez-le ou désactivez-le pour contourner des plantages.
+Audio Sample Rate (restart required) ||| Fréquence audio (redémarrage nécessaire)
+This should match the frontend audio output rate (Hz) setting. ||| Doit correspondre à la fréquence de sortie audio (Hz) de l'interface.
+Audio Latency ||| Latence audio
+If set too low, audio dropouts can occur. Value is for internal processing and the actually perceived latency will be higher. ||| Trop basse, le son peut couper. La valeur concerne le traitement interne : la latence réellement perçue est plus élevée.
+SoundBlaster Settings ||| Réglages SoundBlaster
+Set the address, interrupt, low 8-bit and high 16-bit DMA. ||| Règle l'adresse, l'interruption (IRQ) et les canaux DMA 8 bits et 16 bits.
+MIDI Output ||| Sortie MIDI
+Select the .SF2 SoundFont file, .ROM file or interface used for MIDI output. ||| Choisit le fichier SoundFont .SF2, le fichier .ROM ou l'interface utilisés pour la musique MIDI.
+To add SoundFonts or ROM files, copy them into the 'system' directory of the frontend. ||| Pour ajouter des SoundFonts ou des fichiers ROM, copiez-les dans le dossier 'system' de l'interface.
+To use the frontend MIDI driver, make sure it's set up correctly. ||| Pour utiliser le pilote MIDI de l'interface, vérifiez qu'il est bien configuré.
+To add SoundFonts or ROM files, copy them into the 'system' directory of DOSBox Pure. ||| Pour ajouter des SoundFonts ou des fichiers ROM, copiez-les dans le dossier 'system' de DOSBox Pure.
+Sets the volume of Sound Blaster output (including Creative Music System / GameBlaster). ||| Règle le volume de la Sound Blaster (Creative Music System / GameBlaster compris).
+Volume > MIDI Synthesizer ||| Volume > Synthétiseur MIDI
+Sets the volume of MIDI output (SoundFont or MT-32). ||| Règle le volume de la musique MIDI (SoundFont ou MT-32).
+Sets the volume of Adlib music (FM/OPL). ||| Règle le volume de la musique Adlib (FM/OPL).
+Volume > PC-Speaker ||| Volume > Haut-parleur du PC
+Sets the volume of the PC-Speaker. ||| Règle le volume du haut-parleur interne du PC.
+Volume > CD-ROM Audio ||| Volume > Audio du CD-ROM
+Sets the volume of CD-ROM Audio output. ||| Règle le volume des pistes audio du CD-ROM.
+Volume > Other Devices ||| Volume > Autres périphériques
+Sets the volume of Tandy Sound System, Gravis Ultra Sound output and Disney Sound Source. ||| Règle le volume du Tandy Sound System, de la Gravis Ultrasound et du Disney Sound Source.
+Advanced > SoundBlaster Type ||| Avancé > Modèle de SoundBlaster
+Type of emulated SoundBlaster card. ||| Le modèle de carte SoundBlaster émulé.
+SoundBlaster 16 (default) ||| SoundBlaster 16 (par défaut)
+Advanced > SoundBlaster Adlib/FM Mode ||| Avancé > Mode Adlib/FM de la SoundBlaster
+The SoundBlaster emulated FM synth mode. All modes are Adlib compatible except CMS. ||| Le mode de synthèse FM émulé. Tous les modes sont compatibles Adlib, sauf CMS.
+Auto (select based on the SoundBlaster type) (default) ||| Auto (selon le modèle de SoundBlaster) (par défaut)
+Dual OPL-2 (Dual OPL-2 used by SoundBlaster Pro 1.0 for stereo sound) ||| Dual OPL-2 (double OPL-2 de la SoundBlaster Pro 1.0 pour le son stéréo)
+Advanced > SoundBlaster Adlib Provider ||| Avancé > Moteur Adlib de la SoundBlaster
+Provider for the Adlib emulation. Default has good quality and low performance requirements. ||| Le moteur d'émulation Adlib. Celui par défaut est de bonne qualité et peu gourmand.
+High quality Nuked OPL3 ||| Nuked OPL3 haute qualité
+Advanced > Enable Gravis Ultrasound (restart required) ||| Avancé > Activer la Gravis Ultrasound (redémarrage nécessaire)
+Enable Gravis Ultrasound emulation. Settings are fixed at port 0x240, IRQ 5, DMA 3. ||| Active l'émulation de la Gravis Ultrasound. Réglages fixes : port 0x240, IRQ 5, DMA 3.
+If the ULTRADIR variable needs to be different than the default 'C:\\ULTRASND' you need to issue 'SET ULTRADIR=...' in the command line or in a batch file. ||| Si la variable ULTRADIR doit être différente de 'C:\\ULTRASND', tapez 'SET ULTRADIR=...' en ligne de commande ou dans un fichier batch.
+Advanced > Enable Tandy Sound Device (restart required) ||| Avancé > Activer le son Tandy (redémarrage nécessaire)
+Enable Tandy Sound Device emulation even when running without Tandy Graphics Adapter emulation. ||| Active l'émulation du son Tandy même sans l'émulation de la carte graphique Tandy.
+Advanced > Swap Stereo Channels ||| Avancé > Inverser les canaux stéréo
+Swap the left and the right audio channel. ||| Inverse les canaux audio gauche et droit.
+
+### dosbox-pure/dosbox_pure_osd.h
+[ ] Set Setting Override For Loaded Game ||| [ ] Réglage propre au jeu chargé
+Unable to write config override %c:\\%s ||| Impossible d'écrire le réglage propre au jeu %c:\\%s
+DOSBox Pure Settings Menu ||| Réglages de DOSBox Pure
+Up ||| Haut
+Down ||| Bas
+Left ||| Gauche
+Right ||| Droite
+B (Down) ||| B (bas)
+A (Right) ||| A (droite)
+Y (Left) ||| Y (gauche)
+X (Up) ||| X (haut)
+    Gamepad Mapper is disabled |||     Configuration manette désactivée
+    for this controller port |||     pour ce port de manette
+    Set 'Use Gamepad Mapper' |||     Choisissez 'Utiliser la config. manette'
+    in the Controls menu |||     dans le menu Commandes
+  [Create Binding] |||   [Créer une affectation]
+Preset:  ||| Préréglage : 
+ Analog  |||  analogique 
+    Function:  |||     Fonction : 
+Wheel Options:  ||| Options de la roue : 
+  Add Option |||   Ajouter une option
+Warning: ||| Attention :
+  Wheel is inaccessible because no |||   La roue est inaccessible car aucun
+  button was bound to Action Wheel |||   bouton n'est affecté à la roue
+  options have been defined here |||   option n'est définie ici
+    Close Mapper |||     Fermer la configuration
+Select Preset ||| Choisir un préréglage
+Fill Unbound with Generic Keys ||| Compléter avec des touches génériques
+[Reset Mapping] ||| [Réinitialiser]
+  [Additional Binding] |||   [Affectation supplémentaire]
+  [Remove Binding] |||   [Supprimer l'affectation]
+  [ Change Controller Input ] |||   [ Changer le bouton de la manette ]
+  [ Assign Controller Input ] |||   [ Choisir un bouton de la manette ]
+Cancel ||| Annuler
+   >  Assign New Input |||    >  Nouvelle commande
+  Press an input on the controller |||   Appuyez sur un bouton de la manette
+Gamepad Mapper ||| Configuration de la manette
+Controller Port %d ||| Port de manette %d
+DOSBOX PURE START MENU ||| MENU DE DÉMARRAGE DOSBOX PURE
+- No Content Loaded - ||| - Aucun contenu chargé -
+EJECT ||| SORTIR
+INSERT ||| METTRE
+* [SET AUTO START] ||| * [LANCEMENT AUTO]
+Skip showing the text console ||| Ne pas afficher la console texte
+Skip showing first %d frames ||| Ne pas afficher les %d premières images
+SHIFT/L2/R2 + Restart to come back ||| MAJ/L2/R2 + Redémarrer pour revenir
+Auto Start is Enabled ||| Lancement auto activé
+\x7 Run ||| \x7 Jouer
+\x1A\x1B Set Auto Start ||| \x1A\x1B Lancement auto
+\x18\x19 Scroll ||| \x18\x19 Défiler
+Reset DOS to ||| Réinitialiser DOS
+Are you sure you want to reset DOS ||| Voulez-vous vraiment réinitialiser DOS
+exit DOSBox? ||| et quitter ?
+and shut down DOSBox Pure? ||| et quitter DOSBox Pure ?
+start this? ||| pour lancer ?
+to start the selected application? ||| pour lancer le programme choisi ?
+CANCEL ||| ANNULER
+DOS Crashed ||| DOS a planté
+Reset ||| Réinitialiser
+[ Boot from Disk Image ] ||| [ Démarrer sur l'image disque ]
+[ Run Installed Operating System ] ||| [ Lancer le système d'exploitation installé ]
+[ Run System Shell ] ||| [ Lancer un shell système ]
+[ Boot and Install New Operating System ] ||| [ Démarrer et installer un nouveau système ]
+[ Load Content ] ||| [ Charger un contenu ]
+Active Configuration:  ||| Configuration active : 
+Default ||| Par défaut
+[ Select Game Configuration ] ||| [ Choisir la configuration du jeu ]
+No executable file found ||| Aucun fichier exécutable trouvé
+Go to Command Line ||| Aller à la ligne de commande
+Close Menu ||| Fermer le menu
+Exit DOSBox Pure ||| Quitter DOSBox Pure
+Select Boot System Mode ||| Choisir le mode de démarrage
+Hard Disk Size For Install ||| Taille du disque dur pour l'installation
+Create a new dynamic hard disk image in the following location: ||| Créer une image de disque dur dynamique à cet emplacement :
+%3d %cB Hard Disk ||| Disque dur de %3d %co
+Hard disk images over 2GB will be formatted with FAT32 ||| Les images de plus de 2 Go seront formatées en FAT32
+NOTE: FAT32 is only supported in Windows 95C and newer ||| NOTE : le FAT32 n'est reconnu qu'à partir de Windows 95C
+[ Boot Only Without Creating Hard Disk Image ] ||| [ Démarrer sans créer d'image de disque dur ]
+Select Operating System Disk Image ||| Choisir l'image disque du système
+[ Refresh List ] ||| [ Actualiser la liste ]
+Changes made to the C: drive will be discarded ||| Les modifications du lecteur C: seront abandonnées
+Changes made to the C: drive will be stored in the following location: ||| Les modifications du lecteur C: seront enregistrées ici :
+D: will be based on the loaded .IMG file ||| D: sera basé sur le fichier .IMG chargé
+Changes made to the D: drive will be stored in the following location: ||| Les modifications du lecteur D: seront enregistrées ici :
+Changes made to the D: drive will be discarded ||| Les modifications du lecteur D: seront abandonnées
+D: hard drive was disabled, use only mounted CDs ||| Disque dur D: désactivé, seuls les CD montés sont utilisés
+Select System Shell ||| Choisir un shell système
+[ Saving & Loading ] ||| [ Sauvegarde et chargement ]
+Select Game Configuration ||| Choisir la configuration du jeu
+Run Game ||| Lancer le jeu
+The configuration can be switched with the On-Screen Menu ||| La configuration peut être changée avec le menu à l'écran
+or by holding shift or L2/R2 when restarting the core ||| ou en maintenant MAJ ou L2/R2 au redémarrage
+Run Other Program ||| Lancer un autre programme
+[ Go Up ] ||| [ Dossier parent ]
+[ Load this folder as content ] ||| [ Charger ce dossier comme contenu ]
+No files ||| Aucun fichier
+Saving and Loading ||| Sauvegarde et chargement
+Save Name:  ||| Nom : 
+Save Slot:  ||| Emplacement : 
+Save ||| Sauvegarder
+Load ||| Charger
+Back ||| Retour
+[ Mount as CD/DISK Image ] ||| [ Monter comme image CD/disque ]
+[ Load as Content ] ||| [ Charger comme contenu ]
+The selected configuration can't be applied because the settings in the files below have been customized: ||| La configuration choisie ne peut pas être appliquée, car les réglages des fichiers ci-dessous ont été personnalisés :
+To use the configuration as intended the files need to be reset, but any changes made to them by you will be lost. ||| Pour utiliser la configuration comme prévu, ces fichiers doivent être réinitialisés, et vos modifications seront perdues.
+[ Yes, reset these files ] ||| [ Oui, réinitialiser ces fichiers ]
+[ No, keep my custom files as is ] ||| [ Non, garder mes fichiers tels quels ]
+[ Cancel ] ||| [ Annuler ]
+Detected keyboard and joypad being pressed at the same time.\n ||| Clavier et manette utilisés en même temps.\n
+To freely use the keyboard without hotkeys enable 'Game Focus' (Scroll Lock key by default) if available. ||| Pour utiliser librement le clavier sans les raccourcis, activez 'Game Focus' (touche Arrêt défil par défaut) si disponible.
+START MENU ||| MENU
+ON-SCREEN KEYBOARD ||| CLAVIER VIRTUEL
+CONTROLLER MAPPER ||| CONFIG. MANETTE
+START ||| MENU
+KEYBOARD ||| CLAVIER
+CONTROLS ||| MANETTE
+SETTINGS ||| RÉGLAGES
+* GAME ENDED - EXITING IN %u SECONDS - PRESS ANY KEY TO CONTINUE * ||| * FIN DU JEU - FERMETURE DANS %u SECONDES - APPUYEZ SUR UNE TOUCHE POUR CONTINUER *
+* PRESS ANY KEY TO RETURN TO START MENU * ||| * APPUYEZ SUR UNE TOUCHE POUR REVENIR AU MENU *
+Use setting General > Advanced > Start Menu to enable exiting automatically ||| Réglage Général > Avancé > Menu de démarrage pour quitter automatiquement
+Unsupported file type %s ||| Type de fichier non reconnu : %s
+
+### dosbox-pure/dosbox_pure_libretro.cpp
+Move Up ||| Monter
+Move Down ||| Descendre
+Move Left ||| Aller à gauche
+Move Right ||| Aller à droite
+Left Click ||| Clic gauche
+Right Click ||| Clic droit
+Middle Click ||| Clic du milieu
+Speed Up ||| Accélérer
+Slow Down ||| Ralentir
+Hat Up ||| Chapeau haut
+Hat Down ||| Chapeau bas
+Hat Left ||| Chapeau gauche
+Hat Right ||| Chapeau droite
+Open Menu / Keyboard ||| Ouvrir le menu / clavier
+Action Wheel ||| Roue d'actions
+Port #1 while holding ||| Port n°1 en maintenant
+Port #2 while holding ||| Port n°2 en maintenant
+Port #3 while holding ||| Port n°3 en maintenant
+Port #4 while holding ||| Port n°4 en maintenant
+CD-ROM image ||| image CD-ROM
+Unable to open %s file: %s%s ||| Impossible d'ouvrir le fichier %s : %s%s
+DOS crashed: %s ||| DOS a planté : %s
+General MIDI SoundFont ||| SoundFont General MIDI
+Frontend MIDI driver ||| Pilote MIDI de l'interface
+Disabled ||| Désactivé
+System directory scan finished ||| Analyse du dossier system terminée
+Scan System directory for soundfonts (open this menu again after) ||| Rechercher des SoundFonts dans le dossier system (rouvrir ce menu ensuite)
+System MIDI driver ||| Pilote MIDI du système
+Unable to change setting which was fixed with game configuration ||| Ce réglage est imposé par la configuration du jeu
+Unable to change value while game is running ||| Impossible de changer cette valeur pendant le jeu
+Setting will be applied after restart ||| Le réglage sera appliqué au redémarrage
+To enable OpenGL hardware rendering, close and re-open. ||| Pour activer le rendu OpenGL matériel, fermez et relancez.
+Detected Automatic GamePad mappings for %s ||| Configuration automatique de la manette détectée pour %s
+Error during OpenGL initialization. Please switch the '3dfx Voodoo Performance' video core option to 'Software'. Enable logging for details. ||| Erreur au démarrage d'OpenGL. Réglez l'option vidéo 'Performances 3dfx Voodoo' sur 'Logiciel'. Activez le journal pour plus de détails.
+Startup Resolution: %d x %d @ %4.2f hz ||| Résolution de départ : %d x %d @ %4.2f Hz
+Emulation Speed: %4.1f%% ||| Vitesse d'émulation : %4.1f%%
+Load State Error:  ||| Erreur de chargement : 
+Invalid file format ||| Format de fichier non valide
+%sUnsupported version (%d) ||| %sVersion non reconnue (%d)
+Unable to load a save state while game the isn't running, start it first. ||| Impossible de charger une sauvegarde quand le jeu n'est pas lancé : lancez-le d'abord.
+\nIf using rewind, make sure to modify the related core option. ||| \nSi vous utilisez le retour en arrière, modifiez l'option correspondante.
+Save State Error:  ||| Erreur de sauvegarde : 
+%sWrong graphics chip configuration (%s instead of %s) ||| %sMauvaise carte graphique (%s au lieu de %s)
+%sWrong memory size configuration (%d MB instead of %d MB) ||| %sMauvaise taille de mémoire (%d Mo au lieu de %d Mo)
+%sWrong SVGA mode configuration (%d KB VGA RAM instead of %D KB) ||| %sMauvais mode SVGA (%d Ko de mémoire VGA au lieu de %D Ko)
+Serialize Warning:  ||| Avertissement de sauvegarde : 
+Inconsistent file system state or wrong disks mounted ||| État des fichiers incohérent ou mauvais disques montés
+Inconsistent device handlers ||| Périphériques incohérents
+Loaded into different program type, risk of system crash ||| Chargé dans un autre type de programme, risque de plantage
+
+### dosbox-pure/dosbox_pure_run.h
+Unable to open %s file: %s%s ||| Impossible d'ouvrir le fichier %s : %s%s
+ (file is read-only!) |||  (fichier en lecture seule !)
+OS image ||| image système
+ (create file failed) |||  (création du fichier impossible)
+D: drive image ||| image du lecteur D:
+Unable to open %s file: %s ||| Impossible d'ouvrir le fichier %s : %s
+System Shell ||| shell système
+Error in DOS.YML: %.*s ||| Erreur dans DOS.YML : %.*s
+
+### dosbox-pure/dosbox_pure_pad.h
+Corrupt gamepad mapping data in %c:\\%s ||| Configuration de manette corrompue dans %c:\\%s
+Unable to write gamepad mapping data %c:\\%s ||| Impossible d'écrire la configuration de manette %c:\\%s
+Generic Keyboard ||| Clavier générique
+Mouse w/ Left Analog ||| Souris sur le stick gauche
+Mouse w/ Right Analog ||| Souris sur le stick droit
+Gravis Gamepad (4 Buttons) ||| Manette Gravis (4 boutons)
+First 2 Button Joystick ||| Premier joystick 2 boutons
+Second 2 Button Joystick ||| Second joystick 2 boutons
+Both DOS Joysticks ||| Les deux joysticks DOS
+Custom Mapping ||| Configuration personnalisée
+[Pad Mapper]  ||| [Config. manette] 
+Disabled ||| Désactivé
+Use Gamepad Mapper ||| Utiliser la config. manette
+Custom Keyboard Bindings ||| Touches personnalisées
+Custom Keyboard + Mouse on Left Stick and B/A/X ||| Touches personnalisées + souris sur stick gauche et B/A/X
+Custom Keyboard + Mouse on Right Stick and L/R/X ||| Touches personnalisées + souris sur stick droit et L/R/X
+Content Provided Mapping ||| Configuration fournie par le contenu
+Gamepad mapping data is invalid ||| Configuration de manette non valide
+
+### dosbox-pure-unleashed/main.cpp
+<Disconnected Controller> ||| <Manette déconnectée>
+D-Pad Up ||| Croix haut
+D-Pad Down ||| Croix bas
+D-Pad Left ||| Croix gauche
+D-Pad Right ||| Croix droite
+Left Bumper ||| Bouton LB
+Right Bumper ||| Bouton RB
+Left Trigger ||| Gâchette LT
+Right Trigger ||| Gâchette RT
+Left Stick Press ||| Clic stick gauche
+Right Stick Press ||| Clic stick droit
+Left Stick Up ||| Stick gauche haut
+Left Stick Down ||| Stick gauche bas
+Left Stick Left ||| Stick gauche gauche
+Left Stick Right ||| Stick gauche droite
+Right Stick Up ||| Stick droit haut
+Right Stick Down ||| Stick droit bas
+Right Stick Left ||| Stick droit gauche
+Right Stick Right ||| Stick droit droite
+Cross Button (Down) ||| Croix (bas)
+Circle Button (Right) ||| Rond (droite)
+Square Button (Left) ||| Carré (gauche)
+Triangle Button (Up) ||| Triangle (haut)
+Error while saving state ||| Erreur pendant la sauvegarde
+Saved State ||| Partie sauvegardée
+Error while loading state ||| Erreur pendant le chargement
+Loaded State ||| Partie chargée
+Host: Player joined (IP: %d.%d.%d.%d) ||| Hôte : un joueur a rejoint la partie (IP : %d.%d.%d.%d)
+Host: Player left (IP: %d.%d.%d.%d) ||| Hôte : un joueur est parti (IP : %d.%d.%d.%d)
+Connected to network host ||| Connecté à l'hôte réseau
+Disconnected from network host ||| Déconnecté de l'hôte réseau
+Host: Unable to start server (port %d, interface %s) ||| Hôte : impossible de démarrer le serveur (port %d, interface %s)
+all interfaces ||| toutes les interfaces
+Started network host, waiting for connections ||| Hôte réseau démarré, en attente de connexions
+Connecting to network host (%s:%d) ||| Connexion à l'hôte réseau (%s:%d)
+Locked mouse pointer ||| Souris bloquée
+Unlocked mouse pointer ||| Souris libérée
