@@ -54,6 +54,8 @@ for fichier, paires in sections.items():
 # --- 3. accents dans le menu (dosbox_pure_osd.h) ---
 osd = os.path.join(racine, 'dosbox-pure/dosbox_pure_osd.h')
 s = io.open(osd, encoding='utf-8', newline='').read()
+crlf = '\r\n' in s                      # fichiers en fin de ligne Windows (git sous Windows)
+if crlf: s = s.replace('\r\n', '\n')
 corrections = [
 ('struct DBP_BufferDrawing : DBP_Buffer\n',
  '''// [FR] Les textes sont en UTF-8 : conversion vers la police du BIOS (page de code 437) pour afficher les accents
@@ -103,6 +105,7 @@ for ancien, nouveau in corrections:
     if nouveau.split('\n')[0] in s and ancien not in s: continue          # déjà appliqué
     if s.count(ancien) != 1: probleme.append(ancien.strip().split('\n')[0][:70]); continue
     s = s.replace(ancien, nouveau)
+if crlf: s = s.replace('\n', '\r\n')
 io.open(osd, 'w', encoding='utf-8', newline='').write(s)
 
 print('Textes remplacés : %d' % total)
