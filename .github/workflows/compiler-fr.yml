@@ -1,0 +1,36 @@
+name: Compiler DOSBox Pure FR
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  windows-64bits:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        path: fr
+
+    - name: Telecharger le code de DOSBox Pure
+      shell: bash
+      run: |
+        git clone --depth 1 https://codeberg.org/schelling/dosbox-pure.git dosbox-pure
+        git clone --depth 1 https://codeberg.org/schelling/dosbox-pure-unleashed.git dosbox-pure-unleashed
+        git clone --depth 1 https://codeberg.org/schelling/ZillaLib.git ZillaLib || git clone --depth 1 https://github.com/schellingb/ZillaLib.git ZillaLib
+
+    - name: Appliquer la traduction francaise
+      env:
+        PYTHONIOENCODING: utf-8
+      run: python fr/traduction/appliquer_traduction.py .
+
+    - uses: microsoft/setup-msbuild@v2
+
+    - name: Compiler
+      run: |
+        cd dosbox-pure-unleashed
+        MSBuild.exe DOSBoxPure-vs.vcxproj /p:Configuration=ReleaseGLCORE /p:Platform=x64 /m
+
+    - uses: actions/upload-artifact@v4
+      with:
+        name: DOSBoxPure-FR-win64
+        path: dosbox-pure-unleashed/**/DOSBoxPure.exe
